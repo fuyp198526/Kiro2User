@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "name": "React Test Generator",
+  "description": "Automatically create or update test files when saving React component files",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "*.tsx",
+      "*.jsx",
+      "*.ts"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Create or update the test file for this React component. If the test file doesn't exist, create it with basic test structure. If it exists, review and update it to match the current component implementation. Follow the project's testing conventions from tech.md."
+  },
+  "workspaceFolderName": "Kiro2Use",
+  "shortName": "react-test-generator"
+}
