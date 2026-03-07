@@ -122,3 +122,4 @@ temp/
 
 # Diagnostic reports
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+*.jar

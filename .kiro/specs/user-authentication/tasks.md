@@ -24,7 +24,7 @@ The implementation follows an incremental approach: core interfaces and types fi
     - Export PasswordService interface and implementation
     - _Requirements: 1.7, 5.6, 6.1, 6.2, 6.3, 6.4, 6.5_
   
-  - [ ]* 2.2 Write property test for password hashing round-trip
+  - [x] 2.2 Write property test for password hashing round-trip
     - **Property 21: Valid passwords pass validation**
     - Generate random valid passwords and verify they pass validation
     - Verify hashed passwords can be verified with original password
